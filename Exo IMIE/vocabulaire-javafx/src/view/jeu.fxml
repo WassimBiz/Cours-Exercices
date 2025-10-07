@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="controller.JeuController">
+    <VBox spacing="15" AnchorPane.topAnchor="30" AnchorPane.leftAnchor="30" AnchorPane.rightAnchor="30">
+        <VBox fx:id="listeMotsBox" spacing="10"/>
+        <Button text="Afficher le score" onAction="#afficherScore"/>
+    </VBox>
+</AnchorPane>

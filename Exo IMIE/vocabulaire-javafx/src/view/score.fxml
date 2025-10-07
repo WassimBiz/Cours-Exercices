@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="controller.ScoreController">
+    <VBox spacing="20" alignment="CENTER" AnchorPane.topAnchor="50" AnchorPane.leftAnchor="50" AnchorPane.rightAnchor="50">
+        <Label fx:id="scoreLabel" text="Score"/>
+        <Button text="Retour à l'accueil" onAction="#retourAccueil"/>
+    </VBox>
+</AnchorPane>
